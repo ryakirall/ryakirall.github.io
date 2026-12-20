@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每晚夜里自我独行随处荡多冰冷_深夜独行治愈歌单_城市夜行情绪电台</title>
+<meta name="description" content="每晚夜里自我独行随处荡多冰冷，这里是深夜独行者的城市夜行电台：夜行歌单、情绪文字、城市夜路故事与陪伴指南，陪你走完漫长而安静的夜间时光。">
+<meta name="keywords" content="每晚夜里自我独行随处荡多冰冷,深夜独行,城市夜行,治愈歌单,夜间情绪电台">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.yexing-radio.example/">
+<meta property="og:title" content="每晚夜里自我独行随处荡多冰冷">
+<meta property="og:description" content="城市夜行电台，为深夜独行的人准备歌单、文字与陪伴。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#0f1b2b;
+  --ink-2:#1d2c40;
+  --night:#132238;
+  --night-deep:#0a1420;
+  --paper:#f4f7fb;
+  --paper-2:#e8eef7;
+  --brand:#3d7fd6;
+  --brand-2:#6fa8ea;
+  --accent:#f2a94b;
+  --accent-2:#ffd18a;
+  --muted:#5d6d83;
+  --line:#d6dfec;
+  --ok:#2f9e78;
+  --shadow:0 10px 30px rgba(15,27,43,.10);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,Segoe UI,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#1a1206;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px;flex-wrap:wrap}
+.logo{font-size:1.05rem;font-weight:800;letter-spacing:.02em;color:var(--ink);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:11px;height:11px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(242,169,75,.25)}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .78rem;border-radius:10px;color:var(--ink-2);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--paper-2);color:var(--brand);text-decoration:none}
+.nav a:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--ink);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (max-width:860px){
+  .header-inner{min-height:58px}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav{width:100%;margin-left:0}
+  .nav ul{flex-direction:column;gap:.1rem;padding:.4rem 0 .7rem;border-top:1px dashed var(--line);display:none}
+  .nav.open ul{display:flex}
+  .nav a{padding:.6rem .7rem}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#eaf1fb;
+  background:linear-gradient(180deg,#0b1626 0%,#132238 55%,#1b2f4a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(111,168,234,.35),transparent 55%),
+             radial-gradient(circle at 12% 80%,rgba(242,169,75,.22),transparent 50%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:clamp(2.6rem,6vw,4.6rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.75rem,3.6vw,2.7rem);line-height:1.28;margin:0 0 1rem;font-weight:800;
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p.lead{font-size:clamp(.98rem,1.5vw,1.12rem);color:#c8d6ea;margin:0 0 1.5rem;max-width:34em}
+.hero .tagline{display:inline-block;font-size:.82rem;letter-spacing:.18em;color:var(--accent-2);border:1px solid rgba(255,209,138,.45);border-radius:999px;padding:.3rem .9rem;margin-bottom:1rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:12px;padding:.72rem 1.2rem;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn-primary{background:var(--accent);color:#1b1204;box-shadow:0 8px 20px rgba(242,169,75,.35)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eaf1fb;border-color:rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:0 24px 60px rgba(0,0,0,.5);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:1rem;bottom:1rem;right:1rem;font-size:.82rem;color:#dfe9f7;
+  background:rgba(10,20,32,.62);backdrop-filter:blur(6px);padding:.5rem .8rem;border-radius:12px;
+}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+}
+
+/* sections */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.section-head{max-width:52em;margin-bottom:1.9rem}
+.section-head .kicker{
+  font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brand);font-weight:700;
+  display:block;margin-bottom:.5rem
+}
+.section-head h2{font-size:clamp(1.3rem,2.5vw,1.85rem);margin:0 0 .7rem;line-height:1.35}
+.section-head p{margin:0;color:var(--muted)}
+
+/* stats strip */
+.stats{background:#fff;border-block:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0}
+.stat{text-align:center;padding:.4rem}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.75rem);color:var(--brand)}
+.stat span{font-size:.86rem;color:var(--muted)}
+@media (max-width:720px){.stats-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+@media (max-width:960px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 18px 40px rgba(15,27,43,.16);border-color:#bfd3ee}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.45}
+.card-body p{margin:0;font-size:.92rem;color:var(--muted)}
+.meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:.4rem;flex-wrap:wrap}
+.chip{
+  display:inline-block;font-size:.76rem;padding:.16rem .6rem;border-radius:999px;
+  background:var(--paper-2);color:var(--ink-2);border:1px solid var(--line)
+}
+.chip.accent{background:rgba(242,169,75,.18);border-color:rgba(242,169,75,.45);color:#8a5a13}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem}
+.tabs{display:flex;flex-wrap:wrap;gap:.45rem}
+.tab{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.86rem;cursor:pointer;transition:all .18s;
+}
+.tab:hover{border-color:var(--brand-2);color:var(--brand)}
+.tab:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.tab.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.3rem .6rem;
+}
+.search input{border:0;outline:none;padding:.4rem .2rem;font-size:.9rem;min-width:12rem;background:transparent;color:var(--ink)}
+.search:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(111,168,234,.22)}
+.search input::placeholder{color:#9aa8bb}
+.search-hint{font-size:.82rem;color:var(--muted);width:100%;display:none}
+.search-hint.show{display:block}
+.empty{grid-column:1/-1;color:var(--muted);text-align:center;padding:1.6rem;border:1px dashed var(--line);border-radius:14px}
+
+/* post / like buttons */
+.card-actions{display:flex;gap:.5rem;margin-top:.7rem;flex-wrap:wrap}
+.mini{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.32rem .75rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:all .18s
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.mini.liked{background:rgba(242,169,75,.2);border-color:rgba(242,169,75,.6);color:#8a5a13;font-weight:700}
+.mini.saved{background:rgba(47,158,120,.14);border-color:rgba(47,158,120,.5);color:#1f6e54;font-weight:700}
+
+/* story & two column */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start}
+@media (max-width:880px){.split{grid-template-columns:1fr}}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+.panel h3{margin-top:0}
+.quote-list{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.quote-list li{
+  padding-left:1rem;border-left:3px solid var(--brand-2);font-size:.95rem;color:var(--ink-2)
+}
+.quote-list li strong{color:var(--brand);display:block;font-size:.82rem;letter-spacing:.06em}
+
+/* dark band */
+.band{background:linear-gradient(160deg,#0e1c2e,#1c3149);color:#dfe9f7}
+.band .section-head .kicker{color:var(--accent-2)}
+.band .section-head h2{color:#fff}
+.band .section-head p{color:#b7c8de}
+.band .card{background:#16263c;border-color:#2a3f5c;color:#dfe9f7}
+.band .card-body p{color:#a9bdd6}
+.band .chip{background:#22374f;border-color:#31486a;color:#cfe0f5}
+.band .meta{color:#9fb2ca}
+.band .mini{background:#1d3048;border-color:#35496a;color:#d7e4f4}
+.band .mini:hover{border-color:var(--accent);color:var(--accent-2)}
+.band .mini.liked{background:rgba(242,169,75,.22);border-color:rgba(242,169,75,.65);color:var(--accent-2)}
+.band .mini.saved{background:rgba(47,158,120,.22);border-color:rgba(47,158,120,.6);color:#a6e7cf}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem
+}
+.faq-q:focus-visible{outline:3px solid var(--brand-2);outline-offset:-3px}
+.faq-q .ic{color:var(--brand);font-weight:800;transition:transform .2s}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#132238,#25507f 60%,#3d7fd6);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+@media (max-width:820px){.cta{grid-template-columns:1fr}}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.25rem,2.4vw,1.75rem)}
+.cta p{margin:0 0 1.2rem;color:#d5e4f6}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input{
+  flex:1 1 12rem;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);
+  color:#fff;border-radius:12px;padding:.7rem .9rem;font-size:.92rem;outline:none
+}
+.cta input::placeholder{color:#c3d5ea}
+.cta input:focus{border-color:var(--accent-2);box-shadow:0 0 0 3px rgba(255,209,138,.28)}
+.form-msg{font-size:.86rem;color:var(--accent-2);min-height:1.2em;margin-top:.5rem;width:100%}
+
+/* footer */
+.site-footer{background:var(--night-deep);color:#b8c8dd;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:880px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+.site-footer a{color:#b8c8dd}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-bottom{
+  border-top:1px solid #22344b;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8ea2ba
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);transition:opacity .25s,transform .25s;z-index:120
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(9,17,28,.62);display:none;place-items:center;z-index:130;padding:1.2rem
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:34rem;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  max-height:86vh;overflow:auto
+}
+.modal-box h3{margin-top:0}
+.modal-box textarea,.modal-box input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;font-size:.92rem;
+  font-family:inherit;margin:.4rem 0 .9rem;color:var(--ink);outline:none
+}
+.modal-box textarea{min-height:6.5rem;resize:vertical}
+.modal-box textarea:focus,.modal-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(111,168,234,.22)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+
+/* articles */
+.article-list{display:grid;gap:1rem}
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.15rem 1.25rem;
+  display:grid;gap:.5rem;box-shadow:var(--shadow);transition:transform .2s,border-color .2s
+}
+.article-item:hover{transform:translateY(-3px);border-color:#bfd3ee}
+.article-item h3{margin:0;font-size:1.05rem}
+.article-item p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(61,127,214,.45);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:110
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>每晚夜里自我独行随处荡多冰冷</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">夜行主张</a></li>
+        <li><a href="#playlist">夜行歌单</a></li>
+        <li><a href="#routes">夜路分享</a></li>
+        <li><a href="#notes">情绪手记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入电台</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">城市夜行 · 陪伴电台</span>
+        <h1>每晚夜里自我独行随处荡 多冰冷，<em>也总有一盏灯为你亮着</em></h1>
+        <p class="lead">「每晚夜里自我独行随处荡多冰冷」不是一句抱怨，而是许多夜归人的共同写照。我们把深夜独行时的心事、街灯、脚步声与耳机里的旋律收集起来，做成一份可以随身带着走的夜间陪伴清单：歌单、路线、手记和一段不催促你的文字。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#playlist">收听夜行歌单</a>
+          <a class="btn btn-ghost" href="#routes">看看夜路分享</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1200&q=70" alt="深夜城市街灯下一个人独自走过的空荡街道" loading="lazy">
+        <figcaption>夜里的路很安静，安静到能听见自己的呼吸与鞋底的回声。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>128</b><span>精选夜行歌单</span></div>
+      <div class="stat"><b>640+</b><span>城市夜路笔记</span></div>
+      <div class="stat"><b>18</b><span>常驻城市站点</span></div>
+      <div class="stat"><b>每晚 22:00</b><span>电台节目更新</span></div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">夜行主张</span>
+        <h2>独行并不等于孤单，冰冷也可以被重新命名</h2>
+        <p>深夜的街道有一种特殊的秩序：车少了，声音少了，情绪却格外清晰。我们希望「每晚夜里自我独行随处荡多冰冷」这件事，从一种无奈的处境，变成一段可以被认真对待、甚至被温柔使用的个人时间。</p>
+      </div>
+
+      <div class="split">
+        <div>
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=1200&q=70" alt="夜晚空旷的街道与远处亮着的路灯，适合深夜独行时散步" loading="lazy" style="border-radius:16px;box-shadow:var(--shadow)">
+          <h3>走夜路的人，需要的不只是安慰</h3>
+          <p>很多人第一次记住「每晚夜里自我独行随处荡多冰冷」这句话，是在某个下班后很晚的夜里。地铁末班已经过去，便利店的灯白得发亮，风从街口灌进来，外套薄了一点，口袋里的手机电量剩下百分之十七。那种冷，一半来自气温，一半来自说不出口的疲惫。</p>
+          <p>我们做的事很具体：整理适合独行时听的歌，标注每段夜路的光线、坡度与人流，写下那些不必被回复的句子。夜行不需要被治愈，它需要被允许。允许你慢慢地走，允许你临时拐进另一条街，允许你在天桥中间停一会儿，看车流像河流一样从脚下过去。</p>
+          <p>如果你也常在夜里独自走着，欢迎把这座城市的某一段路告诉我们。我们会把它写进夜行地图，让下一个经过的人知道：这条路上有人走过，而且没事。</p>
+        </div>
+        <aside class="panel">
+          <h3>夜行三件小事</h3>
+          <ul class="quote-list">
+            <li><strong>一件外套</strong>夜里降温比预报快，带一件能挡住风的薄外套，比什么都实在。</li>
+            <li><strong>一副耳机</strong>音量控制在能听见车声的程度，音乐负责陪伴，身体负责警觉。</li>
+            <li><strong>一条固定路线</strong>熟悉的路灯间隔、转角与 24 小时便利店，会让安全感自然生长。</li>
+          </ul>
+          <p style="color:var(--muted);font-size:.9rem;margin-bottom:0">小提示：夜间步行请走人行道、留意路口信号灯，尽量选择照明良好、商铺仍在营业的街道。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="playlist">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">夜行歌单</span>
+        <h2>适合独行时按下的播放键</h2>
+        <p>按情绪与步速分类的夜行歌单，专为「每晚夜里自我独行随处荡多冰冷」的时刻准备。点击标签筛选，或在搜索框里输入关键词快速定位。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="tabs" role="tablist" aria-label="歌单标签筛选">
+          <button class="tab active" data-filter="all" role="tab" aria-selected="true">全部</button>
+          <button class="tab" data-filter="walk" role="tab" aria-selected="false">慢走</button>
+          <button class="tab" data-filter="calm" role="tab" aria-selected="false">平静</button>
+          <button class="tab" data-filter="warm" role="tab" aria-selected="false">回暖</button>
+          <button class="tab" data-filter="late" role="tab" aria-selected="false">深夜</button>
+        </div>
+        <label class="search">
+          <span class="sr-only">搜索歌单</span>
+          <span aria-hidden="true">🔍</span>
+          <input id="searchInput" type="search" placeholder="搜索歌单、情绪或曲风…" autocomplete="off">
+        </label>
+        <p class="search-hint" id="searchHint" role="status"></p>
+      </div>
+
+      <div class="grid-3" id="playlistGrid">
+        <article class="card" data-tags="walk calm" data-title="末班之后的慢走 夜间城市轻电子">
+          <img src="https://images.unsplash.com/photo-1493514789931-586cb221d7a7?auto=format&fit=crop&w=900&q=70" alt="夜行歌单封面：城市夜景中缓慢延伸的道路与路灯" loading="lazy">
+          <div class="card-body">
+            <span class="chip accent">慢走</span>
+            <h3>末班之后的慢走</h3>
+            <p>节拍放松、低频柔和的一组轻电子，适合从写字楼走到住处的二十多分钟。鼓点像脚步，不催你，也不让你散掉。</p>
+            <div class="meta"><span>42 分钟</span><span>18 首</span></div>
+            <div class="card-actions">
+              <button class="mini js-like" data-count="126">♡ 126</button>
+              <button class="mini js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="calm" data-title="风里的钢琴 以留白为主的夜间隔直白">
+          <img src="https://images.unsplash.com/photo-1470019693664-1d202d2c0907?auto=format&fit=crop&w=900&q=70" alt="夜行歌单封面：夜色中的安静街道与远处灯光" loading="lazy">
+          <div class="card-body">
+            <span class="chip accent">平静</span>
+            <h3>风里的钢琴</h3>
+            <p>留白很多的钢琴小品与氛围音，夜里听不会有压迫感。适合冷风吹得脸颊发紧、又不想说话的那些路段。</p>
+            <div class="meta"><span>36 分钟</span><span>14 首</span></div>
+            <div class="card-actions">
+              <button class="mini js-like" data-count="98">♡ 98</button>
+              <button class="mini js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="warm" data-title="把手揣进兜里 夜晚回暖的民谣段落">
+          <img src="https://images.unsplash.com/photo-1516156008625-3a9d6067fab5?auto=format&fit=crop&w=900&q=70" alt="夜行歌单封面：温暖灯光下的街角小店与行人身影" loading="lazy">
+          <div class="card-body">
+            <span class="chip accent">回暖</span>
+            <h3>把手揣进兜里</h3>
+            <p>人声为主的民谣与轻民谣，温度感强。独自走路的时候，它会像一个不追问你近况的同行者。</p>
+            <div class="meta"><span>48 分钟</span><span>16 首</span></div>
+            <div class="card-actions">
+              <button class="mini js-like" data-count="143">♡ 143</button>
+              <button class="mini js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="late calm" data-title="凌晨一点的安静 城市深夜氛围音">
+          <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=900&q=70" alt="夜行歌单封面：凌晨一点稀疏车流的城市道路" loading="lazy">
+          <div class="card-body">
+            <span class="chip accent">深夜</span>
+            <h3>凌晨一点的安静</h3>
+            <p>环境采样加极简旋律，收录了雨声、远处车流与楼道回声。适合「每晚夜里自我独行随处荡多冰冷」最重的那几晚。</p>
+            <div class="meta"><span>55 分钟</span><span>12 首</span></div>
+            <div class="card-actions">
+              <button class="mini js-like" data-count="171">♡ 171</button>
+              <button class="mini js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="walk warm" data-title="回家之前的七分钟 轻快夜行小调">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=900&q=70" alt="夜行歌单封面：夜间城市天际线与亮起的窗户" loading="lazy">
+          <div class="card-body">
+            <span class="chip accent">慢走</span>
+            <h3>回家之前的七分钟</h3>
+            <p>轻快的吉他小调串在一起，步速会不自觉加快一点。适合拐进小区之前的那一段路，让情绪在进门之前落地。</p>
+            <div class="meta"><span>29 分钟</span><span>11 首</span></div>
+            <div class="card-actions">
+              <button class="mini js-like" data-count="87">♡ 87</button>
+              <button class="mini js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="late walk" data-title="人潮散尽以后 长夜慢速电音">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=900&q=70" alt="夜行歌单封面：夜间街道上的霓虹与空荡人行道" loading="lazy">
+          <div class="card-body">
+            <span class="chip accent">深夜</span>
+            <h3>人潮散尽以后</h3>
+            <p>慢速、层叠的电音段落，配合街灯一盏盏后退的画面。不需要歌词，它只是把夜路拉长了一点。</p>
+            <div class="meta"><span>51 分钟</span><span>15 首</span></div>
+            <div class="card-actions">
+              <button class="mini js-like" data-count="112">♡ 112</button>
+              <button class="mini js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" style="display:none">没有找到匹配的歌单，换一个关键词试试，或点击「全部」查看完整列表。</p>
+    </div>
+  </section>
+
+  <section id="routes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">夜路分享</span>
+        <h2>来自不同城市的夜行路线与现场</h2>
+        <p>我们把听友投稿的夜路整理成条目，标注长度、光线与人流。它们大多不很长，却能让人重新理解「每晚夜里自我独行随处荡多冰冷」这句话里的城市感。</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=70" alt="夜路分享配图：立交桥下的夜间人行道与路灯" loading="lazy">
+          <div class="card-body">
+            <span class="chip">1.8 公里</span>
+            <h3>沿河堤走一段，再上天桥</h3>
+            <p>堤上路灯间距均匀，风大但视野开阔；上桥之后能看见整条河的城市倒影。全程约二十五分钟，途中有两处便利店可补给热饮。</p>
+            <div class="meta"><span>照明良好</span><span>人流稀少</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=900&q=70" alt="夜路分享配图：深夜仍亮灯的书店与橱窗" loading="lazy">
+          <div class="card-body">
+            <span class="chip">0.9 公里</span>
+            <h3>穿过老城区的三条窄街</h3>
+            <p>窄街两侧是店面卷帘与零星夜间营业的小店，走起来有种旧电影的质感。坡度平缓，适合慢慢挪步，也适合停下来读招牌。</p>
+            <div class="meta"><span>店铺密集</span><span>适合慢走</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=900&q=70" alt="夜路分享配图：深夜空荡的地铁站出入口" loading="lazy">
+          <div class="card-body">
+            <span class="chip">2.4 公里</span>
+            <h3>末班车之后的站前广场</h3>
+            <p>广场空得能听见自己的脚步声，喷泉水声在夜里格外清楚。出站后沿主干道走，路灯与监控齐全，安全感较高。</p>
+            <div class="meta"><span>广场空旷</span><span>信号稳定</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1508050919630-b135583b29ab?auto=format&fit=crop&w=900&q=70" alt="夜路分享配图：夜里亮着灯的便利店门口" loading="lazy">
+          <div class="card-body">
+            <span class="chip">1.2 公里</span>
+            <h3>便利店与小区之间的那段路</h3>
+            <p>很短，却是最多人投稿的一段。买一杯热的东西，把剩下的路走完——很多人说，这是每晚夜里自我独行随处荡多冰冷最容易过去的时刻。</p>
+            <div class="meta"><span>全程照明</span><span>有热饮</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">情绪手记</span>
+        <h2>写给夜行者的几段话</h2>
+        <p>这些文字来自节目编辑与听友投稿，记录那些发生在夜路上的细小时刻。点击「点赞」或「收藏」，可以把它们留在你的夜间清单里。</p>
+      </div>
+
+      <div class="article-list">
+        <article class="article-item">
+          <span class="chip accent">手记</span>
+          <h3>冷是具体的，孤独是抽象的</h3>
+          <p>风从袖口进来的时候，你会先觉得冷，然后才想起自己是一个人。把外套拉链拉到顶，把耳机塞紧一点，那点抽象的孤独就有了具体的容器。夜里独行不是问题，它只是需要被好好安放。</p>
+          <div class="card-actions">
+            <button class="mini js-like" data-count="64">♡ 64</button>
+            <button class="mini js-save">☆ 收藏</button>
+            <button class="mini js-copy" data-link="https://www.yexing-radio.example/#notes">⧉ 复制链接</button>
+          </div>
+        </article>
+        <article class="article-item">
+          <span class="chip accent">手记</span>
+          <h3>街灯之间的距离，刚好走十一步</h3>
+          <p>有人认真数过，从一盏路灯走到下一盏，大约是十一步。数着数着，慌张就淡了。城市用这种重复的节奏托住深夜的人，让你知道前面还有光，而且每隔十一步就会再来一次。</p>
+          <div class="card-actions">
+            <button class="mini js-like" data-count="89">♡ 89</button>
+            <button class="mini js-save">☆ 收藏</button>
+            <button class="mini js-copy" data-link="https://www.yexing-radio.example/#notes">⧉ 复制链接</button>
+          </div>
+        </article>
+        <article class="article-item">
+          <span class="chip accent">手记</span>
+          <h3>别急着回家，先在天桥站一会儿</h3>
+          <p>天桥中间的一段通常没什么人。站在栏杆边往下看，车灯连成河，声音被风削得很薄。那几分钟属于你自己，不属于工作，也不属于任何需要交代的关系。站够了再走，回家会轻松一些。</p>
+          <div class="card-actions">
+            <button class="mini js-like" data-count="137">♡ 137</button>
+            <button class="mini js-save">☆ 收藏</button>
+            <button class="mini js-copy" data-link="https://www.yexing-radio.example/#notes">⧉ 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">夜行守则</span>
+        <h2>让深夜独行更安心、更从容</h2>
+        <p>陪伴不等于冒险。下面这些细节，是编辑团队和常跑夜路的听友一起整理的经验，写下来是为了让你走得更稳。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card" style="padding:1.3rem">
+          <h3>路线可预期</h3>
+          <p>提前知道下一个路口、下一家仍在营业的店铺在哪。可预期的路线，会把「每晚夜里自我独行随处荡多冰冷」的不安压低很多。</p>
+        </div>
+        <div class="card" style="padding:1.3rem">
+          <h3>电量与共享位置</h3>
+          <p>出门前把手机充到八成以上，给家人或朋友开一个实时位置共享。安全感来自这些笨拙但有效的小动作。</p>
+        </div>
+        <div class="card" style="padding:1.3rem">
+          <h3>听见环境</h3>
+          <p>耳机音量留出听见车声与脚步声的余量。音乐是陪伴，不是隔绝；夜里最重要的是保持对周围世界的感知。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于夜行陪伴电台的问答</h2>
+        <p>如果你刚认识我们，下面这些问题可以帮你快速了解这里在做什么。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">「每晚夜里自我独行随处荡多冰冷」是什么含义？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">它描述的是一种很常见的夜间状态：独自走在路上，街灯与冷风包围着，周围没有人，情绪也随之沉下来。我们把这句话当作夜行者的共同语言，用歌单、路线和手记去回应它。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">夜行歌单需要付费吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">不需要。页面上的歌单标签与说明完全免费，你可以按情绪与步速筛选，把喜欢的条目收藏下来，形成属于自己的夜行清单。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何投稿自己的夜行路线？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">页面下方有投稿入口，填写路线长度、照明情况与一句你的感受即可。我们会挑选具体、有画面感的投稿，整理进夜路分享栏目。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">深夜独行有哪些需要注意的安全事项？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">优先选择照明良好、商铺仍在营业的街道；保持手机电量与位置共享；耳机不要完全隔绝环境声；遇到陌生人跟随请尽快进入便利店等公共场所。安全永远排在体验之前。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把今晚要走的路，写进电台</h2>
+          <p>订阅夜行陪伴电台，每晚 22:00 收到一份夜间歌单与一段不催促你的文字。也可以直接投稿，告诉我们「每晚夜里自我独行随处荡多冰冷」在你所在城市是什么模样。</p>
+          <form id="subForm" novalidate>
+            <label class="sr-only" for="email">邮箱地址</label>
+            <input id="email" type="email" placeholder="输入你的邮箱，订阅夜间陪伴" required>
+            <button class="btn btn-primary" type="submit">订阅电台</button>
+            <button class="btn btn-ghost" type="button" id="openSubmit">投稿夜路</button>
+            <p class="form-msg" id="formMsg" role="status"></p>
+          </form>
+        </div>
+        <div>
+          <ul class="quote-list" style="color:#d5e4f6">
+            <li><strong>每晚 22:00</strong>一份夜行歌单，一首不打扰人的开场曲。</li>
+            <li><strong>每周三</strong>城市夜路更新，附照明与补给点提示。</li>
+            <li><strong>随时</strong>投稿入口开放，欢迎写下你走过的那段路。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>每晚夜里自我独行随处荡多冰冷</h4>
+        <p style="font-size:.9rem;margin:0">城市夜行陪伴电台。以歌单、路线与手记，回应每一个深夜独行的时刻，让冰冷的路也有被认真对待的理由。</p>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#about">夜行主张</a></li>
+          <li><a href="#playlist">夜行歌单</a></li>
+          <li><a href="#routes">夜路分享</a></li>
+          <li><a href="#notes">情绪手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">订阅与投稿</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>深夜独行</li>
+          <li>城市夜行</li>
+          <li>夜间情绪电台</li>
+          <li>治愈歌单</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 夜行陪伴电台 · 本站内容为夜行主题的生活陪伴信息</span>
+      <span>夜间出行请优先选择照明良好路段，注意人身安全</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿你的夜行路线</h3>
+    <p style="color:var(--muted);font-size:.92rem">写下这段路的名字、长度和一句现场感受，我们会挑选整理进夜路分享栏目。</p>
+    <label for="routeName" style="font-size:.88rem;font-weight:700">路线名称</label>
+    <input id="routeName" type="text" placeholder="例如：沿河堤走一段，再上天桥">
+    <label for="routeDesc" style="font-size:.88rem;font-weight:700">现场感受</label>
+    <textarea id="routeDesc" placeholder="风从哪边来，灯光是什么颜色，你走完时的心情…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="closeSubmit" style="color:var(--ink);border-color:var(--line);background:#fff">取消</button>
+      <button class="btn btn-primary" type="button" id="sendSubmit">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"每晚夜里自我独行随处荡多冰冷",
+  "url":"https://www.yexing-radio.example/",
+  "description":"城市夜行陪伴电台，为深夜独行的人提供夜行歌单、夜路分享与情绪手记。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"夜行陪伴电台",
+    "url":"https://www.yexing-radio.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.yexing-radio.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var tabs = document.querySelectorAll('.tab');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#playlistGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(' ');
+      var text = ((card.getAttribute('data-title') || '') + ' ' + card.textContent).toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchKw = !kw || text.indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    if(kw){
+      searchHint.textContent = '搜索「' + kw + '」找到 ' + visible + ' 个夜行歌单';
+      searchHint.classList.add('show');
+    } else {
+      searchHint.classList.remove('show');
+      searchHint.textContent = '';
+    }
+  }
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      activeFilter = tab.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.js-like');
+    if(likeBtn){
+      var liked = likeBtn.classList.toggle('liked');
+      var n = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      n = liked ? n + 1 : n - 1;
+      likeBtn.setAttribute('data-count', n);
+      likeBtn.textContent = (liked ? '♥ ' : '♡ ') + n;
+      showToast(liked ? '已为这条夜行内容点赞' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.js-save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到你的夜行清单' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.js-copy');
+    if(copyBtn){
+      var link = copyBtn.getAttribute('data-link') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('链接地址：' + link);
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅 */
+  var subForm = document.getElementById('subForm');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      formMsg.textContent = '请填写一个有效的邮箱地址，我们会把夜间歌单发到那里。';
+      return;
+    }
+    formMsg.textContent = '订阅成功，今晚 22:00 的第一份夜行歌单正在路上。';
+    document.getElementById('email').value = '';
+    showToast('订阅成功');
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  var openBtn = document.getElementById('openSubmit');
+  var closeBtn = document.getElementById('closeSubmit');
+  var sendBtn = document.getElementById('sendSubmit');
+  function openModal(){ modal.classList.add('open'); document.getElementById('routeName').focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  sendBtn.addEventListener('click', function(){
+    var name = document.getElementById('routeName').value.trim();
+    var desc = document.getElementById('routeDesc').value.trim();
+    if(!name || !desc){
+      showToast('请把路线名称和现场感受都填上');
+      return;
+    }
+    document.getElementById('routeName').value = '';
+    document.getElementById('routeDesc').value = '';
+    closeModal();
+    showToast('投稿已收到，感谢你为夜行者点亮一段路');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
